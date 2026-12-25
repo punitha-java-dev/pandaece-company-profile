@@ -111,7 +111,12 @@ export default function Home() {
               <a href={link.href} key={link.label}>{link.label}</a>
             ))}
           </nav>
-          <a className="button button-dark header-cta" href="https://pandaece.com/book-a-meeting/">
+          <a
+            className="button button-dark header-cta"
+            href="https://wa.me/918217794751?text=Hi%20PANDAeCE%2C%20I%27d%20like%20to%20get%20started%20with%20your%20digital%20marketing%20and%20technology%20services."
+            target="_blank"
+            rel="noreferrer"
+          >
             Get Started <span aria-hidden="true">↗</span>
           </a>
           <details className="mobile-menu">
@@ -282,7 +287,12 @@ export default function Home() {
               </div>
 
               <div className="ceo-actions">
-                <a className="button button-dark" href="https://pandaece.com/book-a-meeting/" target="_blank" rel="noreferrer">
+                <a
+                  className="button button-dark"
+                  href="https://wa.me/918217794751?text=Hi%20PANDAeCE%2C%20I%27d%20like%20to%20connect%20and%20discuss%20growth%20opportunities%20for%20my%20business."
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   Connect With Us <span aria-hidden="true">↗</span>
                 </a>
               </div>
@@ -422,10 +432,20 @@ export default function Home() {
                 Have a business goal? Let&apos;s connect and explore the right digital solutions for your business.
               </p>
               <div className="contact-quick-links">
-                <a className="button button-whatsapp" href="https://wa.me/918217794751" target="_blank" rel="noreferrer">
+                <a
+                  className="button button-whatsapp"
+                  href="https://wa.me/918217794751?text=Hi%20PANDAeCE%2C%20I%20have%20a%20business%20goal%20and%20would%20like%20to%20explore%20your%20digital%20solutions."
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   Chat on WhatsApp <span aria-hidden="true">↗</span>
                 </a>
-                <a className="button button-outline contact-book-btn" href="https://pandaece.com/book-a-meeting/" target="_blank" rel="noreferrer">
+                <a
+                  className="button button-outline contact-book-btn"
+                  href="https://wa.me/918217794751?text=Hi%20PANDAeCE%2C%20I%27d%20like%20to%20schedule%20a%20call%20with%20your%20team."
+                  target="_blank"
+                  rel="noreferrer"
+                >
                   Schedule a Call <span aria-hidden="true">↗</span>
                 </a>
               </div>
